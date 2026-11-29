@@ -43,3 +43,14 @@ LOGIN_REDIRECT_URL='dashboard'
 LOGOUT_REDIRECT_URL='login'
 SECURE_CONTENT_TYPE_NOSNIFF=True
 X_FRAME_OPTIONS='DENY'
+ALLOWED_HOSTS = [
+    "web-production-55472670.up.railway.app",
+    ".up.railway.app",
+    "localhost",
+    "127.0.0.1",
+]
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://web-production-55472670.up.railway.app",
+    "https://*.up.railway.app",
+]
